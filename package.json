@@ -29,7 +29,7 @@
     "tailwind-merge": "^3.7.0"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.19",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/typography": "^0.5.4",
     "@types/node": "^20",
@@ -37,6 +37,11 @@
     "@types/react-dom": "^19",
     "tailwindcss": "^4.3.3",
     "typescript": "^5",
-    "wrangler": "^4.156.1"
+    "wrangler": "^4.171.0"
+  },
+  "overrides": {
+    "@node-minify/terser": {
+      "terser": "^5.51.4"
+    }
   }
 }
